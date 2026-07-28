@@ -46,6 +46,10 @@ a { color: inherit; text-decoration: none; }
   --serif: 'Cormorant', Georgia, serif;
 }
 
+@media (min-width: 2400px) {
+  :root { --max: 1920px; }
+}
+
 nav {
   position: absolute; top: 0; left: 0; right: 0; z-index: 300;
   padding: 1.5rem var(--gutter);
@@ -204,7 +208,7 @@ nav {
 .g-logos .c img { width: 100%; height: auto; display: block; }
 
 .g-phones { display: flex; gap: 1.5rem; justify-content: space-between; align-items: flex-start; }
-.g-phones .c { flex: 1; border-radius: var(--r); overflow: hidden; display: flex; justify-content: center; }
+.g-phones .c { flex: 0 1 24%; border-radius: var(--r); overflow: hidden; display: flex; justify-content: center; }
 .g-phones .c img { width: 100%; height: auto; display: block; }
 
 .g-contain { max-width: 75%; border-radius: var(--r); overflow: hidden; }
@@ -622,6 +626,9 @@ footer span { font-size: .5rem; letter-spacing: .16em; text-transform: uppercase
     <div class="proj-info">
       <p class="proj-client">Budget Base</p>
       <p class="proj-desc">A privacy-first, offline-only budgeting app conceived, designed, and shipped to Google Play. Income-weighted bill splitting for up to five users, real-time debt tracking, full data export.</p>
+      <a href="https://play.google.com/store/apps/developer?id=Budget+Base" target="_blank" rel="noopener" style="display:inline-block;margin-top:1.1rem;">
+        <img loading="lazy" src="https://www.willholdsworth.com/images/GetItOnGooglePlay_Badge_Web_color_English.svg" alt="Get it on Google Play" style="height:56px;display:block;">
+      </a>
       <p class="proj-tags">Product Design &nbsp;·&nbsp; UI/UX &nbsp;·&nbsp; Development &nbsp;·&nbsp; Brand Identity</p>
     </div>
   </div>
