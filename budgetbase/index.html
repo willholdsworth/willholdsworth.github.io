@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en-GB" data-ad-client="" data-ad-slot="">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Budget Base | Free budget planner for bills and income</title>
+<meta name="description" content="Upgrade from your spreadsheet to get a clearer overview of your bills and income. Free to use in your browser.">
+<link rel="canonical" href="https://www.willholdsworth.com/budgetbase/">
+<meta name="theme-color" content="#ffffff">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Budget Base">
+<meta property="og:title" content="Budget Base | Free budget planner">
+<meta property="og:description" content="Upgrade from your spreadsheet to get a clearer overview of your bills and income.">
+<meta property="og:url" content="https://www.willholdsworth.com/budgetbase/">
+<meta property="og:image" content="https://www.willholdsworth.com/images/Budget%20Base%20-%20Feature%20Graphic.jpg">
+<meta property="og:image:width" content="1024">
+<meta property="og:image:height" content="500">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="https://www.willholdsworth.com/Budget/icon-192.png">
+<link rel="apple-touch-icon" href="https://www.willholdsworth.com/Budget/icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --ink: #000000;
+  --paper: #ffffff;
+  --muted: #666666;
+  --line: rgba(0, 0, 0, 0.08);
+  --wash: #f5f5f5;
+  --red: #8e1600;
+}
+
+html, body { height: 100%; }
+
+body {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  height: 100dvh;
+  overflow: hidden;
+  font-family: 'Space Grotesk', system-ui, sans-serif;
+  font-weight: 400;
+  color: var(--ink);
+  background: var(--paper);
+  -webkit-font-smoothing: antialiased;
+}
+
+img { display: block; }
+a { color: inherit; text-decoration: none; }
+:focus-visible { outline: 2px solid var(--red); outline-offset: 3px; }
+[hidden] { display: none !important; }
+
+.bar {
+  flex: none;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 8px 20px;
+  padding-top: calc(8px + env(safe-area-inset-top, 0px));
+  border-bottom: 2px solid var(--line);
+}
+.bar-mark img { width: 44px; height: 44px; }
+.bar-link {
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.bar-link:hover { color: var(--ink); }
+.bar-app {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-left: auto;
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+.bar-app img { height: 40px; width: auto; }
+
+.ad {
+  flex: none;
+  padding: 6px 0 10px;
+  border-bottom: 2px solid var(--line);
+  background: var(--wash);
+  text-align: center;
+}
+.ad-label {
+  display: block;
+  margin-bottom: 4px;
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.ad-unit { display: block; margin: 0 auto; width: 320px; height: 50px; }
+@media (min-width: 500px) { .ad-unit { width: 468px; height: 60px; } }
+@media (min-width: 800px) { .ad-unit { width: 728px; height: 90px; } }
+
+.app { flex: 1; min-height: 0; }
+.app iframe { display: block; width: 100%; height: 100%; border: 0; }
+
+@media (max-width: 560px) {
+  .bar { gap: 14px; padding-left: 14px; padding-right: 14px; }
+  .bar-mark img { width: 40px; height: 40px; }
+  .bar-app { gap: 10px; font-size: 12px; }
+  .bar-app img { height: 36px; }
+  .bar-app-more { display: none; }
+}
+@media (max-width: 340px) {
+  .bar-app > span { display: none; }
+}
+</style>
+</head>
+<body>
+
+<header class="bar">
+  <a class="bar-mark" href="https://www.willholdsworth.com/budgetbase/" aria-label="Budget Base">
+    <img src="https://www.willholdsworth.com/Budget/icon-192.png" alt="" width="44" height="44">
+  </a>
+  <a class="bar-link" href="https://www.willholdsworth.com/budgetbase/privacy.html">Privacy</a>
+  <a class="bar-app" href="https://play.google.com/store/apps/details?id=com.willholdsworth.www.budgetbase" target="_blank" rel="noopener">
+    <span>Ad free<span class="bar-app-more"> on Android</span></span>
+    <img src="https://www.willholdsworth.com/images/GetItOnGooglePlay_Badge_Web_color_English.svg" alt="Get it on Google Play" width="135" height="40">
+  </a>
+</header>
+
+<aside class="ad" id="ad" aria-label="Advertisements" hidden>
+  <span class="ad-label">Advertisements</span>
+</aside>
+
+<main class="app">
+  <iframe src="https://www.willholdsworth.com/Budget/" title="Budget Base budget planner" allow="clipboard-write; web-share"></iframe>
+</main>
+
+<script>
+(function () {
+  var root = document.documentElement;
+  var client = root.getAttribute('data-ad-client');
+  var slot = root.getAttribute('data-ad-slot');
+  if (!client || !slot) return;
+
+  var strip = document.getElementById('ad');
+  var unit = document.createElement('ins');
+  unit.className = 'adsbygoogle ad-unit';
+  unit.setAttribute('data-ad-client', client);
+  unit.setAttribute('data-ad-slot', slot);
+  strip.appendChild(unit);
+  strip.hidden = false;
+
+  var loader = document.createElement('script');
+  loader.async = true;
+  loader.crossOrigin = 'anonymous';
+  loader.src = 'https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=' + encodeURIComponent(client);
+  document.head.appendChild(loader);
+
+  (window.adsbygoogle = window.adsbygoogle || []).push({});
+})();
+</script>
+
+</body>
+</html>
